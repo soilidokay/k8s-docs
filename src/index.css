@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-k8s-50: #eef4ff;
+  --color-k8s-100: #d9e6ff;
+  --color-k8s-200: #bcd4ff;
+  --color-k8s-300: #8eb8ff;
+  --color-k8s-400: #5a93ff;
+  --color-k8s-500: #326ce5;
+  --color-k8s-600: #2557cc;
+  --color-k8s-700: #1e45a3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  code,
+  pre {
+    font-family: var(--font-mono);
+  }
+}
+
+.hljs {
+  color: #e2e8f0;
+  background: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-name,
+.hljs-selector-tag,
+.hljs-keyword,
+.hljs-meta {
+  color: #7dd3fc;
+}
+
+.hljs-string,
+.hljs-title,
+.hljs-section,
+.hljs-type,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+  color: #86efac;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag {
+  color: #fcd34d;
+}
+
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-params {
+  color: #c4b5fd;
+}
+
+.hljs-deletion {
+  color: #fca5a5;
+}
+
+.docs-prose pre {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+.docs-prose :not(pre) > code {
+  font-weight: 500;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.375rem;
+  font-size: 0.875em;
+  background-color: #f1f5f9;
+  color: #1e3a8a;
+}
+
+.dark .docs-prose :not(pre) > code {
+  background-color: #1e293b;
+  color: #93c5fd;
+}
+
+.docs-prose :not(pre) > code::before,
+.docs-prose :not(pre) > code::after {
+  content: none;
+}
+
+.docs-prose h2,
+.docs-prose h3 {
+  scroll-margin-top: 5.5rem;
+}
+
+.docs-prose blockquote {
+  border-left-color: #326ce5;
+  background-color: #f8fafc;
+  padding: 0.875rem 1.25rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: normal;
+}
+
+.dark .docs-prose blockquote {
+  background-color: rgba(30, 41, 59, 0.55);
+  border-left-color: #5a93ff;
+}
+
+.docs-prose blockquote p {
+  margin: 0.25rem 0;
+}

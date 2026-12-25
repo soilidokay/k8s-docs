@@ -1,0 +1,17 @@
+{
+  "name": "Kubernetes Docs — Teaching & Learning Guide",
+  "short_name": "K8s Docs",
+  "description": "Structured Kubernetes teaching documentation from Pod mental model to MicroK8s hands-on labs and CLI reference.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#326ce5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
